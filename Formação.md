@@ -4,7 +4,7 @@ Formação Farmacêutico - Usar a engenharia de dados para construir sistema de 
 1 - Graduação em Farmácia - Cruzeiro do Sul Virtual<br>
 2 - Pós em Farmácia Clinica Direcionada à Prescrição Farmacêutica - Wpós, Oswaldo Cruz, ou Albert Einstein<br>
 
-    Buscar Residência em Farmácia Clinica ou Farmacologia.<br>
+    Buscar Residência em Farmácia Clinica ou Farmacologia.
 
 3 - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br>
 4 - Pós em Patologia Clinica - (???????????????)<br> 
