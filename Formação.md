@@ -17,7 +17,7 @@ Wosvaldo Cruz<br>
 Albert Einstein Educação<br>
 Hospital das Clinicas
 Unyela<br>
-Senac
-ICTQ
-http://ibras.com.br
+Senac<br>
+ICTQ<br>
+http://ibras.com.br<br>
  
