@@ -1,5 +1,5 @@
 
-Formação Farmacêutico<br>
+**Formação Farmacêutico**<br>
 
 Usar a engenharia de dados para construir sistema de indicação de medicamentos, identificar doenças com precisão.<br> Construir alimentos não sintéticos e medicamentos para o desenvolvimento intelectual, melhoramento físico e aumento da imunidade do ser humano.<br>
 
@@ -18,7 +18,7 @@ Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos s�
 5 - Pós em Pós-Graduação em Genética Humana - (??????????????????)<br> 
 6 - Pós em Engenharia Genética - (????????????????)
 
-Escolas para estudar
+**Escolas para estudar**
 
 Cruzeiro do Sul Virtual<br> 
 Unip<br>
