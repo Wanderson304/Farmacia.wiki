@@ -1,5 +1,9 @@
 
-Formação Farmacêutico - Usar a engenharia de dados para construir sistema de indicação de medicamentos.
+Formação Farmacêutico<br>
+
+Usar a engenharia de dados para construir sistema de indicação de medicamentos, identificar doenças com precisão.<br> Construir alimentos não sintéticos e medicamentos para o desenvolvimento intelectual, melhoramento físico e aumento da imunidade do ser humano.<br>
+
+Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos são para melhoria suas habilidades.
 
 1 - Graduação em Farmácia - Cruzeiro do Sul Virtual<br>
 2 - Pós em Farmácia Clinica Direcionada à Prescrição Farmacêutica - Wpós, Oswaldo Cruz, ou Albert Einstein<br>
@@ -8,6 +12,11 @@ Formação Farmacêutico - Usar a engenharia de dados para construir sistema de 
 
 3 - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br>
 4 - Pós em Patologia Clinica - (???????????????)<br> 
+
+    Quando estiver com a carreira estabilizada.
+
+5 - Pós em Pós-Graduação em Genética Humana - (??????????????????)<br> 
+6 - Pós em Engenharia Genética - (????????????????)
 
 Escolas para estudar
 
