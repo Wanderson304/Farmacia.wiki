@@ -2,7 +2,8 @@
 Formação Farmacêutico - Usar a engenharia de dados para construir sistema de indicação de medicamentos.
 
 1 - Graduação em Farmácia - Cruzeiro do Sul Virtual<br>
-2 - Pós-graduação em Farmácia Clinica Direcionada à Prescrição Farmacêutica - Oswaldo Cruz, Wpós, ou Albert Einstein <br>
+2 - Pós-graduação em Farmácia Clinica Direcionada à Prescrição Farmacêutica<br>
+    Oswaldo Cruz, Wpós, ou Albert Einstein<br>
 
     Buscar Residência em Farmácia Clinica ou Farmacologia.<br>
 
