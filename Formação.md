@@ -5,15 +5,20 @@ Usar a engenharia de dados para construir sistema de indicação de medicamentos
 
 Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos são para melhoria suas habilidades.
 
+**Fase 1**<br>
+
 **1** - Graduação em Farmácia - Cruzeiro do Sul Virtual<br>
 **2** - Pós em Farmácia Clinica Direcionada à Prescrição Farmacêutica - Wpós, Oswaldo Cruz, ou Albert Einstein<br>
 
     Buscar Residência em Farmácia Clinica ou Farmacologia.
 
+**Fase 2**<br>
+
 **3** - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br>
 **4** - Pós em Patologia Clinica - (Albert Einstein)<br> 
 
     Quando estiver com a carreira estabilizada.
+**Fase 3**<br>
 
 **5** - Pós em Genética Humana - (??????????????????)<br> 
 **6** - Pós em Engenharia Genética - (????????????????)
