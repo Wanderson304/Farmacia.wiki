@@ -19,8 +19,7 @@ Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos s�
 
 **Fase 3**<br>
 
-**5** - Pós em Genética Humana (???????????????)<br>
-**6** - Pós em Engenharia Genética (???????????????)<br>
+**5** - Pós em Genética Humana (FCM - Faculdade de Ciências Médicas)<br>
 
 
 **Escolas para estudar**
