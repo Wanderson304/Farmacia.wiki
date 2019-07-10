@@ -17,7 +17,7 @@ Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos s�
 **3** - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br>
 **4** - Pós em Patologia Clinica - (Albert Einstein)<br> 
 
-**Fase 3**<br>
+**Fase 3** - Analisar a situação atual<br>
 
 **5** - Pós em Genética Humana (FCM - Faculdade de Ciências Médicas)<br>
 
