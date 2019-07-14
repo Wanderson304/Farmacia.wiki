@@ -19,7 +19,12 @@ Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos s�
 
     Verificar um mestrado.
 
-**Fase 3** - Analisar a situação atual<br>
+**Fase 3**<br>
+
+**5** - Pós em Farmácia Clínica e Hospitalar em Cirurgia, Emergência e Trauma - Wpós<br>
+**6** - Pós em Farmacologia clínica e hospitalar em unidade de terapia intensiva - UTI - Wpós<br>
+
+
 
 
 
