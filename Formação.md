@@ -22,7 +22,7 @@ Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos s�
 **Fase 3**<br>
 
 **5** - Pós em Farmácia Clínica e Hospitalar em Cirurgia, Emergência e Trauma - Wpós, ?????<br>
-**6** - Pós em Farmacologia Clínica e hospitalar em unidade de terapia intensiva - UTI - Wpós, ?????<br>
+**6** - Pós em Farmacologia Clínica e Hospitalar em Unidade de Terapia Intensiva - UTI - Wpós, ?????<br>
 
 
 **Escolas para estudar**
