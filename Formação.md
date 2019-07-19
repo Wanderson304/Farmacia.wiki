@@ -10,19 +10,18 @@ Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos s�
 **1** - Graduação em Farmácia - Cruzeiro do Sul<br>
 **2** - Pós em Farmácia Clinica Direcionada à Prescrição Farmacêutica - Wpós, Oswaldo Cruz, ou Albert Einstein<br>
 
-    Buscar Residência em Farmácia Clinica ou Farmacologia.
+    Buscar Residência em Farmácia Clinica ou Farmacologia.<br>
+    Buscar Estágio em Farmácia Clinica ou Farmacologia.
 
 **Fase 2**<br>
 
 **3** - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br>
 **4** - Pós em Patologia Clinica - (Albert Einstein)<br> 
 
-    Verificar um mestrado.
-
 **Fase 3**<br>
 
 **5** - Pós em Farmácia Clínica e Hospitalar em Cirurgia, Emergência e Trauma - Wpós, ?????<br>
-**6** - Pós em Farmacologia Clínica e Hospitalar em Unidade de Terapia Intensiva - UTI - Wpós, ?????<br>
+**6** - Pós em Farmácia Clínica e Hospitalar em Unidade de Terapia Intensiva - UTI - Wpós, ?????<br>
 
 
 **Escolas para estudar**
