@@ -15,11 +15,23 @@ Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos s�
 
 **Fase 2**<br>
 
-**3** - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br>
-**4** - Pós em Patologia Clinica - (Albert Einstein)<br> 
+**3** - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br 
+
+Atrelar a formação [Gestão Pública](https://github.com/Wanderson304/Gestao-Publico/wiki/Forma%C3%A7%C3%A3o) <br>
+
+
+================================================================================
+
+
+
+
+
+
+
 
 **Fase 3**<br>
 
+**4** - Pós em Patologia Clinica - (Albert Einstein)<br>
 **5** - Pós em Farmácia Clínica e Hospitalar em Cirurgia, Emergência e Trauma - Wpós, ?????<br>
 **6** - Pós em Farmácia Clínica e Hospitalar em Unidade de Terapia Intensiva - UTI - Wpós, ?????<br>
 
