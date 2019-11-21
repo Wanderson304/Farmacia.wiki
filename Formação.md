@@ -18,7 +18,7 @@ Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos s�
 **3** - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br 
 
 
-================================================================================
+=====================================================================
 
 
 
