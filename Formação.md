@@ -17,8 +17,6 @@ Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos s�
 
 **3** - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br 
 
-Atrelar a formação [Gestão Pública](https://github.com/Wanderson304/Gestao-Publico/wiki/Forma%C3%A7%C3%A3o) <br>
-
 
 ================================================================================
 
