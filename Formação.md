@@ -36,4 +36,5 @@ Unyela<br>
 Senac<br>
 ICTQ<br>
 [Ibras](http://ibras.com.br)<br>
+[Posfg](https://posfg.com.br/patologia-clinica/) <br>
  
