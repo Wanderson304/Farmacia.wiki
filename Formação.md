@@ -10,21 +10,12 @@ Torne-se especialista em Patologia Clinica e Farmacologia. Os demais assuntos s�
 **1** - Graduação em Farmácia - Cruzeiro do Sul (EAD)<br>
 **2** - Pós em Farmácia Clinica Direcionada à Prescrição Farmacêutica - Wpós<br>
 
-    Buscar Residência em Farmácia Clinica ou Farmacologia.<br>
+    Buscar Residência em Farmácia Clinica ou Farmacologia.
     Buscar Estágio em Farmácia Clinica ou Farmacologia.
 
 **Fase 2**<br>
 
-**3** - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br 
-
-
-=================================================================
-
-
-
-
-
-
+**3** - Pós em Farmacologia - Oswaldo Cruz (Já trabalhando na área)<br>
 
 
 **Fase 3**<br>
@@ -44,5 +35,5 @@ Hospital das Clinicas
 Unyela<br>
 Senac<br>
 ICTQ<br>
-http://ibras.com.br<br>
+[Ibras](http://ibras.com.br)<br>
  
