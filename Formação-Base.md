@@ -3,5 +3,6 @@
 
 [Auxiliar de Enfermagem]() <br>
 
-   Avançar para vestibular de Biomedicina.
+   - Conseguir um emprego.
+   - Avançar para vestibular de Biomedicina.
 
