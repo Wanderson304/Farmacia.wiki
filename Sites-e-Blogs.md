@@ -11,4 +11,4 @@
 [Rádio Farma](https://www.agenciaradioweb.com.br/novosite4/cff/index.php) - Rádio sobre farmácia <br>
 [Podcast](https://www.cff.org.br/pagina.php?id=839) - PodCast sobre farmácia<br>
 [Farmacêutico Saúde - TV](https://programafms.wixsite.com/programafms) - Programa de TV<br>
-[
+[Curso farmacologia mapeada](https://www.instagram.com/farmacologia_mapeada/?hl=pt-br) <br>
